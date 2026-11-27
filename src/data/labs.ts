@@ -6,6 +6,7 @@ import {
   Workflow,
   Boxes,
   Trees,
+  Radar,
   type LucideIcon,
 } from "lucide-react";
 
@@ -56,6 +57,14 @@ export const labs: Lab[] = [
     description: "Explore hierarchical clustering with dendrograms and linkage criteria.",
     icon: Workflow,
     url: "https://alwinvj.github.io/hierarchical-clustering-lab/",
+  },
+  {
+    id: "dbscan",
+    title: "DBSCAN Lab",
+    description:
+      "Explore density-based spatial clustering, understand core points, noise, epsilon, and MinPts.",
+    icon: Radar,
+    url: "https://alwinvj.github.io/DBSCAN-lab/",
   },
   {
     id: "random-forest",
