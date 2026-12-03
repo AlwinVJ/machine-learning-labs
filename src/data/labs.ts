@@ -8,6 +8,7 @@ import {
   Trees,
   Radar,
   Axis3d,
+  Waypoints,
   type LucideIcon,
 } from "lucide-react";
 
@@ -82,6 +83,14 @@ export const labs: Lab[] = [
       "An interactive learning laboratory dedicated to understanding Principal Component Analysis (PCA), its mathematical foundations, dimensionality reduction process, and practical applications.",
     icon: Axis3d,
     url: "https://alwinvj.github.io/PCA/",
+  },
+  {
+    id: "tsne-svd",
+    title: "t-SNE & SVD Laboratory",
+    description:
+      "An interactive educational laboratory exploring t-Distributed Stochastic Neighbor Embedding (t-SNE) and Singular Value Decomposition (SVD) for dimensionality reduction, including mathematical foundations, visualizations, and practical applications.",
+    icon: Waypoints,
+    url: "https://alwinvj.github.io/tsne-svd-laboratory/",
   },
   {
     id: "coming-soon",
