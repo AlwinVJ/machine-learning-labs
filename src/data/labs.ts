@@ -80,7 +80,7 @@ export const labs: Lab[] = [
     id: "pca",
     title: "PCA Laboratory",
     description:
-      "An interactive learning laboratory dedicated to understanding Principal Component Analysis (PCA), its mathematical foundations, dimensionality reduction process, and practical applications.",
+      "Explore Principal Component Analysis (PCA), its mathematical foundations, dimensionality reduction, and applications.",
     icon: Axis3d,
     url: "https://alwinvj.github.io/PCA/",
   },
@@ -88,7 +88,7 @@ export const labs: Lab[] = [
     id: "tsne-svd",
     title: "t-SNE & SVD Laboratory",
     description:
-      "An interactive educational laboratory exploring t-Distributed Stochastic Neighbor Embedding (t-SNE) and Singular Value Decomposition (SVD) for dimensionality reduction, including mathematical foundations, visualizations, and practical applications.",
+      "Explore t-SNE and Singular Value Decomposition (SVD) for dimensionality reduction, visualizations, and math foundations.",
     icon: Waypoints,
     url: "https://alwinvj.github.io/tsne-svd-laboratory/",
   },
