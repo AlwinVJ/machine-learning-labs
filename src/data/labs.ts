@@ -7,6 +7,7 @@ import {
   Boxes,
   Trees,
   Radar,
+  Axis3d,
   type LucideIcon,
 } from "lucide-react";
 
@@ -73,6 +74,14 @@ export const labs: Lab[] = [
       "Explore Random Forest, understand ensemble learning, and experiment with decision trees working together to make predictions.",
     icon: Trees,
     url: "https://alwinvj.github.io/Random_Forest/",
+  },
+  {
+    id: "pca",
+    title: "PCA Laboratory",
+    description:
+      "An interactive learning laboratory dedicated to understanding Principal Component Analysis (PCA), its mathematical foundations, dimensionality reduction process, and practical applications.",
+    icon: Axis3d,
+    url: "https://alwinvj.github.io/PCA/",
   },
   {
     id: "coming-soon",
